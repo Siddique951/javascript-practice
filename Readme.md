@@ -364,3 +364,30 @@ return num % 2 === 0 ? "Even" : "Odd";
 ## 🏆 Day 1 Complete — 13 Dec 2026
 
 ## 📌 Next: Day 2 — Git + GitHub
+
+## ✅ Day 2: Git + GitHub
+
+### 🎤 Interview Definitions
+- **Git:** A version control system that tracks changes in code and keeps history.
+- **GitHub:** A cloud platform to store Git repositories online and collaborate.
+- **Repository (repo):** A project folder that Git tracks.
+- **Commit:** A saved snapshot (checkpoint) of code with a message.
+- **Push:** Sending local commits to GitHub (remote).
+- **Remote / origin:** The online copy of the repo. `origin` is its default name.
+- **Branch:** A separate line of work. `main` is the default branch.
+
+### Roz ka flow
+```
+git status                      # kya badla?
+git add .                       # sab files pack karo
+git commit -m "message"         # save point banao
+git push                        # GitHub pe bhejo
+```
+
+### ❌ Meri Galti
+| Galti | Fix |
+|---|---|
+| `git init` galat folder (`C:\Users\ASUS`) mein chala diya | Hamesha pehle terminal ka path dekho — `js-project>` hona chahiye |
+| `nothing to commit` dekh ke ghabra gaya | Matlab sab pehle se commit hai — error nahi |
+
+## 📌 Next: Day 3
